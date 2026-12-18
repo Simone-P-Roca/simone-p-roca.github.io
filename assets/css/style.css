@@ -198,6 +198,8 @@ img { max-width: 100%; display: block; }
   font-weight: 700;
   letter-spacing: -0.01em;
 }
+/* As wide as the button, so the updated line wraps within it. */
+.cv-file { width: min-content; }
 .cv-download {
   display: inline-flex;
   align-items: center;
@@ -206,6 +208,7 @@ img { max-width: 100%; display: block; }
   padding: 7px 15px;
   font-size: 0.9rem;
   font-weight: 500;
+  white-space: nowrap;
   color: var(--fg);
   text-decoration: none;
   border: 1px solid var(--border);
@@ -226,10 +229,11 @@ img { max-width: 100%; display: block; }
   flex-shrink: 0;
 }
 .cv-updated {
-  margin-top: 8px;
-  font-size: 0.8rem;
+  margin-top: 16px;
+  font-size: 0.7rem;
   color: var(--fg-muted);
 }
+.cv-updated time { white-space: nowrap; }
 .block__content p {
   font-size: 1rem;
   line-height: 1.75;
