@@ -225,6 +225,11 @@ img { max-width: 100%; display: block; }
   transform: translateY(-2px) rotate(-45deg);
   flex-shrink: 0;
 }
+.cv-updated {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: var(--fg-muted);
+}
 .block__content p {
   font-size: 1rem;
   line-height: 1.75;
