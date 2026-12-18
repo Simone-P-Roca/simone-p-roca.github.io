@@ -53,8 +53,7 @@
     display: flex !important;
   }
   .updates-more,
-  .cv-download,
-  .cv-updated {
+  .cv-file {
     display: none;
   }
 

@@ -198,13 +198,21 @@ img { max-width: 100%; display: block; }
   font-weight: 700;
   letter-spacing: -0.01em;
 }
-/* As wide as the button, so the updated line wraps within it. */
-.cv-file { width: min-content; }
+.cv-file {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 14px;
+}
+/* Beside the sections: stacked, as wide as the button, so the updated line wraps within it. */
+@media (min-width: 768px) {
+  .cv-file { display: block; width: min-content; }
+  .cv-updated { margin-top: 16px; }
+}
 .cv-download {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  margin-top: 14px;
   padding: 7px 15px;
   font-size: 0.9rem;
   font-weight: 500;
@@ -229,7 +237,6 @@ img { max-width: 100%; display: block; }
   flex-shrink: 0;
 }
 .cv-updated {
-  margin-top: 16px;
   font-size: 0.7rem;
   color: var(--fg-muted);
 }
